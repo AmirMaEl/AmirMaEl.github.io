@@ -46,6 +46,9 @@
   </style>
 </head>
 <body>
+  <canvas class="mandelbrot-bg" aria-hidden="true"></canvas>
+  <div class="mandelbrot-overlay" aria-hidden="true"></div>
+
   <header class="site-header" role="banner">
     <div class="site-header__inner">
       <nav class="site-header__nav" aria-label="Primary">
@@ -227,6 +230,19 @@
     {
       "publications": [
         {
+          "title": "Prompt-Guided Image Editing with Masked Logit Nudging in Visual Autoregressive Models",
+          "authors": "A El-Ghoussani, M Hoelle, G Carneiro, V Belagiannis",
+          "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPRf) Findings, accepted (Apr 2026)",
+          "conference": "CVPRf",
+          "year": 2026,
+          "cover": "https://arxiv.org/html/2604.14591v1/x1.png",
+          "resources": [
+            { "label": "arXiv", "url": "https://arxiv.org/abs/2604.14591" },
+            { "label": "PDF", "url": "https://arxiv.org/pdf/2604.14591" },
+            { "label": "Code", "url": "https://github.com/AmirMaEl/MLN" }
+          ]
+        },
+        {
           "title": "Visual Autoregressive Modelling for Monocular Depth Estimation",
           "authors": "A El-Ghoussani, A Kaup, N Navab, G Carneiro, V Belagiannis",
           "venue": "International Conference on Computer Vision Theory and Applications (VISAPP), Best Paper Award Candidate (top 5%), accepted (Nov 2025)",
@@ -284,6 +300,7 @@
     }
   </script>
   <script src="scripts/publications.js" defer></script>
+  <script src="scripts/mandelbrot-bg.js" defer></script>
 
 </body>
 </html>
