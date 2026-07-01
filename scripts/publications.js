@@ -81,7 +81,7 @@
     if (publication.award) {
       const award = document.createElement("span");
       award.className = "publication-card__award";
-      award.textContent = `★ ${publication.award}`;
+      award.textContent = publication.award;
       header.appendChild(award);
     }
 
